@@ -15,11 +15,15 @@ Open Ecosystem to build and share visualizations by finding insights in data
 # Statement
 
 * provide pluggable data access, so developers can write their own data providers
+* provide a generic repository for visualization assets
 * provide pluggable applications infrastructure, so developers can write their own apps to manipulate with visualizations and data
+* provide a transparent process around the development and building the product 
+* provide a dev-friendly environment for building and publishing solutions  
+* take care about credentials 
 
 # Arch 
 
-Build a platform or foundation for building and sharing visualization. Visualization repo, stablish open for data provider/consumer 
+Build a platform or foundation for creation and sharing visualization. Visualization repo, establish open for data provider/consumer 
 
 
 
