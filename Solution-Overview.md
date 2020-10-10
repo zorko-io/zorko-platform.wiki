@@ -19,7 +19,7 @@ Open Ecosystem to build and share visualizations by finding insights in data
 * provide pluggable applications infrastructure, so developers can write their own apps to manipulate with visualizations and data
 * provide a transparent process around the development and building the product 
 * provide a dev-friendly environment for building and publishing solutions  
-* take care about credentials 
+* take care of security, for example credentials 
 
 # Arch 
 
